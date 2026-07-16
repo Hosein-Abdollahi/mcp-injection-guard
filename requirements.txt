@@ -1,0 +1,2 @@
+fastmcp>=3.0        # MCP server framework (powers ~70% of MCP servers)
+pytest>=8.0         # tests only
